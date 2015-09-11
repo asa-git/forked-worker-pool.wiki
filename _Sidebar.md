@@ -2,7 +2,7 @@
 * TODO: Examples
 * API
   * [The Pool](api-pool)
-  * TODO: worker
+  * [The Workers](api-worker)
 * MISC
   * TODO: FAQ
   * TODO: TODOs
