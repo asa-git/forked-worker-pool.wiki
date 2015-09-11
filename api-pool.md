@@ -21,7 +21,7 @@ The Pool is the main object you will interact with, to instanciate and send data
 >```javascript
 >var Pool = require('forked-worker-pool');
 >
->var config = { path: './myPool.js', size: 10, autoStart: true}
+>var config = { path: './myWorker.js', size: 10, autoStart: true};
 >var myPool = new Pool();
 >```
 

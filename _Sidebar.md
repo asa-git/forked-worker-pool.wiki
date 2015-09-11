@@ -1,5 +1,5 @@
 ###[Home]
-* TODO: Examples
+* [Examples](example)
 * API
   * [The Pool](api-pool)
   * [The Workers](api-worker)
