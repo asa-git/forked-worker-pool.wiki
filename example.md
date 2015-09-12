@@ -6,7 +6,7 @@ The following example is a silly one allowing us to sum 2 numbers.
 First the worker:  
 Create a file 'myworker.js' with the following content:
 ```javascript
-var ForkedWorker = require('forked-worker-pool/ForkedWorker');
+var ForkedWorker = require('forked-worker-pool').ForkedWorker;
 
 new ForkedWorker()
 	// register our callback to receive the data from the pool
@@ -23,7 +23,7 @@ Now that our worker is created, let's create our main application handling the p
 
 Create a file 'main.js' with the following content:
 ```javascript
-var Pool = require('forked-worker-pool');
+var Pool = require('forked-worker-pool').Pool;
 
 // create the pool and start the 2 forked instances at the same time
 var config = { path: './myworker.js', size: 2, autoStart: true };

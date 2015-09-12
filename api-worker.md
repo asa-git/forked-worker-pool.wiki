@@ -15,7 +15,7 @@ The module would then be passed as one of the configuration parameters of your p
 >
 >**Example:**
 >```javascript
->var ForkedWorker = require('forked-worker-pool/ForkedWorker');
+>var ForkedWorker = require('forked-worker-pool').ForkedWorker;
 >
 >var myWorker = new ForkedWorker();
 >```

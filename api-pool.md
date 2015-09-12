@@ -19,7 +19,7 @@ The Pool is the main object you will interact with, to instanciate and send data
 >
 >**Example:**
 >```javascript
->var Pool = require('forked-worker-pool');
+>var Pool = require('forked-worker-pool').Pool;
 >
 >var config = { path: './myWorker.js', size: 10, autoStart: true};
 >var myPool = new Pool();
